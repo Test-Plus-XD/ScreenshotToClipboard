@@ -3,9 +3,9 @@
 set -euo pipefail
 
 source_directory="$(cd "$(dirname "$0")" && pwd)"
-install_directory="$HOME/Library/Application Support/screenshot-clipboard"
-program="$install_directory/screenshot-clipboard"
-label="local.screenshot-clipboard"
+install_directory="$HOME/Library/Application Support/ScreenshotToClipboard"
+program="$install_directory/ScreenshotToClipboard"
+label="local.screenshot-to-clipboard"
 agent="$HOME/Library/LaunchAgents/$label.plist"
 backup="$source_directory/screencapture-settings-backup.plist"
 
@@ -26,7 +26,7 @@ cat > "$agent" <<PLIST
     <key>RunAtLoad</key><true/>
     <key>KeepAlive</key><true/>
     <key>LimitLoadToSessionType</key><string>Aqua</string>
-    <key>StandardErrorPath</key><string>$HOME/Library/Logs/screenshot-clipboard.log</string>
+    <key>StandardErrorPath</key><string>$HOME/Library/Logs/ScreenshotToClipboard.log</string>
 </dict>
 </plist>
 PLIST

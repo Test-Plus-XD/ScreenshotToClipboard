@@ -1,4 +1,4 @@
-# screenshot-clipboard
+# ScreenshotToClipboard
 
 A small macOS helper that copies every screenshot saved to the Desktop to the clipboard too, so one shortcut gives you both the file and a pasteable image.
 
@@ -12,8 +12,8 @@ bash install.sh
 
 The installer:
 
-- builds the helper into `~/Library/Application Support/screenshot-clipboard/`
-- adds a LaunchAgent, `local.screenshot-clipboard`, so it starts at login
+- builds the helper into `~/Library/Application Support/ScreenshotToClipboard/`
+- adds a LaunchAgent, `local.screenshot-to-clipboard`, so it starts at login
 - backs up your screenshot settings next to the script, then sets "Save to" to file
 
 macOS may ask to let the helper access your Desktop. Screenshots must be saved to the Desktop.
@@ -30,4 +30,8 @@ This removes the helper and sets "Save to" to **Clipboard**. If you used another
 
 ## Log
 
-`~/Library/Logs/screenshot-clipboard.log`
+`~/Library/Logs/ScreenshotToClipboard.log`
+
+## License
+
+[MIT](LICENSE)
